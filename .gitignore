@@ -1,4 +1,4 @@
 #ignore node_modules directory don't need to add seprately
 node_modules/
-
+.env
 #ignore other entries
