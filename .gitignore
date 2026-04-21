@@ -1,4 +1,4 @@
-#ignore node_modules directory
+#ignore node_modules directory don't need to add seprately
 node_modules/
 
 #ignore other entries
